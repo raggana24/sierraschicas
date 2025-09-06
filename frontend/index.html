@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AccesApp</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <style>
+      html, body, #root { height: 100%; margin: 0; }
+      #map { height: calc(100% - 60px); }
+      header { height: 60px; padding: 10px 16px; display: flex; gap: 12px; align-items: center; border-bottom: 1px solid #ddd; }
+      .badge { padding: 4px 8px; border-radius: 6px; background:#eee; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

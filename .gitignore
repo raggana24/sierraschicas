@@ -1,0 +1,20 @@
+# Java/Maven
+target/
+*.iml
+.idea/
+
+# Node
+node_modules/
+dist/
+
+# VS Code
+.vscode/
+
+# Envs
+.env
+
+# Docker
+*.local.yml
+
+# OS
+.DS_Store
